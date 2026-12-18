@@ -1,7 +1,7 @@
 # Informativa sulla Privacy (Privacy Policy)
 
 **Ultimo aggiornamento:** 18/12/2026  
-**Titolare del trattamento:** Fkn_Phil31 — Contatto: `[inserisci-email@dominio.it]`
+**Titolare del trattamento:** Fkn_Phil31 — Contatto: fknphil31@gmail.com
 
 1. **Dati trattati**  
    Per funzionare, il bot può elaborare:
