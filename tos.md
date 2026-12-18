@@ -1,7 +1,7 @@
 # Termini di Servizio (ToS)
 
 **Ultimo aggiornamento:** 18/12/2026  
-**Titolare / Sviluppo:** Fkn_Phil31 — Contatto: `[inserisci-email@dominio.it]`
+**Titolare / Sviluppo:** Fkn_Phil31 — Contatto: fknphil31@gmail.com
 
 1. **Accettazione**  
    Utilizzando l'applicazione e il bot Discord **ProdigyRP** accetti questi Termini di Servizio e le Linee guida della community di Discord.
